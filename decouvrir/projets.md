@@ -70,9 +70,9 @@ Le site des produits de Lectura pour apprendre à lire : une méthode de lecture
 D'autres sites sont à l'étude :
 
 <ul class="projets-etude" markdown="0">
-  <li><span class="cp-icone">{% include icone-projet.html nom='outils' %}</span><span><strong>LecturaTools</strong> : des outils de lecture</span></li>
-  <li><span class="cp-icone">{% include icone-projet.html nom='de' %}</span><span><strong>LecturaGames</strong> : des jeux de lettres et de sons</span></li>
-  <li><span class="cp-icone">{% include icone-projet.html nom='livres' %}</span><span><strong>LecturaBooks</strong> : des livres</span></li>
+  <li><span class="cp-icone">{% include icone-projet.html nom='outils' %}</span><img class="logo-etude" src="{{ '/assets/images/projets/lecturatools.webp' | relative_url }}" width="384" height="128" alt="LecturaTools"><span>Des outils de lecture</span></li>
+  <li><span class="cp-icone">{% include icone-projet.html nom='de' %}</span><img class="logo-etude" src="{{ '/assets/images/projets/lecturagames.webp' | relative_url }}" width="384" height="128" alt="LecturaGames"><span>Des jeux de lettres et de sons</span></li>
+  <li><span class="cp-icone">{% include icone-projet.html nom='livres' %}</span><img class="logo-etude" src="{{ '/assets/images/projets/lecturabooks.webp' | relative_url }}" width="384" height="128" alt="LecturaBooks"><span>Des livres</span></li>
 </ul>
 
 </div>
