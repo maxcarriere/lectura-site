@@ -59,7 +59,7 @@ Les démos de LecturaLingua et de LecturaVoice utilisent la génération actuell
 
 <div class="projet-bloc" markdown="1">
 
-<h3 class="projet-titre" id="lecturaeducation"><span class="cp-icone">{% include icone-projet.html nom='ardoise' %}</span>LecturaEducation</h3>
+<h3 class="projet-titre" id="lecturaeducation"><span class="cp-icone">{% include icone-projet.html nom='ardoise' %}</span><span class="projet-logo"><img src="{{ '/assets/images/projets/lecturaeducation.webp' | relative_url }}" width="384" height="128" alt="LecturaEducation"></span></h3>
 
 Le site des produits de Lectura pour apprendre à lire : une méthode de lecture (manuel et application), des applications et des jeux, des histoires syllabiques. **En préparation** : Lectura construit d'abord les ressources communes à ces produits, une liste de mots illustrés et la progression des leçons. Le site ouvrira avec le premier produit.
 
