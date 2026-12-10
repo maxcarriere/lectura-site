@@ -19,7 +19,7 @@ L'analyse du langage permet de découper un texte en suivant la **prononciation 
 
 **Composantes / Fonctionnalités**
 
-- **Mise en forme du texte** pour l'apprentissage : syllabes séparées, sons voyelles et consonnes distingués, sons complexes identifiés par des couleurs, lettres muettes estompées, liaisons marquées ; en page à imprimer ou en PDF. *En ligne sur [LecturaLingua](https://lingua.lectura.world/syllabes).*
+- **Mise en forme du texte** pour l'apprentissage : syllabes séparées, sons voyelles et consonnes distingués, sons complexes identifiés par des couleurs, lettres muettes estompées, liaisons marquées ; en page à imprimer ou en PDF. *En ligne sur [LecturaTools](https://tools.lectura.world/lecture-syllabique/).*
 - **Synthèse vocale en mode syllabique**, qui lit le texte syllabe par syllabe. *En ligne sur [LecturaVoice](https://voice.lectura.world/tts).*
 - **Surlignage synchronisé** du texte avec la voix, pour que l'enfant voie quel son est prononcé. *En ligne sur LecturaVoice.*
 - **Tuiles interactives** dans des applications ou sur le web : chaque syllabe touchée est lue. *En cours.*

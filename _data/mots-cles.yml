@@ -35,9 +35,14 @@
   region: traduction
 - sigle: "Lecture syllabique"
   libelle: "mise en forme pour apprendre à lire"
-  url: https://lingua.lectura.world/syllabes
-  projet: lingua
-  region: phonetique
+  url: https://tools.lectura.world/lecture-syllabique/
+  projet: tools
+  region: lecture
+- sigle: "Éditeurs"
+  libelle: "vos livres en lecture syllabique, sur devis"
+  url: https://tools.lectura.world/lecture-syllabique/#editeurs
+  projet: tools
+  region: lecture
 - sigle: "STT"
   libelle: "reconnaissance vocale"
   url: https://voice.lectura.world/stt

@@ -47,7 +47,7 @@ C'est grâce à cet alignement que les corpus d'entraînement des modèles [G2P]
 ## Essayer en ligne
 
 <div class="try-online-btn">
-  <a href="https://lingua.lectura.world/syllabes">Essayer l'Aligneur en ligne (génération actuelle) →</a>
+  <a href="https://tools.lectura.world/lecture-syllabique/">Essayer l'Aligneur en ligne (génération actuelle) →</a>
 </div>
 
 ---

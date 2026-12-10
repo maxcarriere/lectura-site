@@ -28,11 +28,10 @@ Le lexique du français de Lectura. Le dictionnaire **WiKiLeXiK** se consulte gr
 
 <h3 class="projet-titre" id="lecturalingua"><span class="cp-icone">{% include icone-projet.html nom='letters' %}</span><a class="projet-logo" href="https://lingua.lectura.world"><img src="{{ '/assets/images/projets/lecturalingua.webp' | relative_url }}" width="458" height="128" alt="LecturaLingua"></a></h3>
 
-L'analyse de la langue écrite, en français et en anglais : analyse grammaticale, passage de l'écrit à la prononciation (G2P) et de la prononciation à l'écrit (P2G), correcteur, traduction et lecture syllabique. Les outils sont gratuits et sans inscription.
+L'analyse de la langue écrite, en français et en anglais : analyse grammaticale, passage de l'écrit à la prononciation (G2P) et de la prononciation à l'écrit (P2G), correcteur et traduction. Les outils sont gratuits et sans inscription.
 
 <div class="cta-links">
   <a href="https://lingua.lectura.world">lingua.lectura.world</a>
-  <a href="https://lingua.lectura.world/syllabes">Lecture syllabique</a>
 </div>
 
 </div>
@@ -51,7 +50,20 @@ La voix : synthèse vocale avec surlignage synchronisé du texte, reconnaissance
 
 </div>
 
-Les démos de LecturaLingua et de LecturaVoice utilisent la génération actuelle des modules de Lectura (v1). La licence commerciale et les modèles sont sur demande (voir l'[offre Pro]({{ '/offres/pro/' | relative_url }})).
+<div class="projet-bloc" markdown="1">
+
+<h3 class="projet-titre" id="lecturatools"><span class="cp-icone">{% include icone-projet.html nom='outils' %}</span><a class="projet-logo" href="https://tools.lectura.world"><img src="{{ '/assets/images/projets/lecturatools.webp' | relative_url }}" width="384" height="128" alt="LecturaTools"></a></h3>
+
+Des outils gratuits pour lire et écrire le français, sans inscription : la lecture syllabique d'un texte, avec ses syllabes colorées, ses lettres muettes et ses liaisons, à imprimer ou en PDF. Pour les éditeurs, la mise en lecture syllabique de livres et de supports, sur devis.
+
+<div class="cta-links">
+  <a href="https://tools.lectura.world">tools.lectura.world</a>
+  <a href="https://tools.lectura.world/lecture-syllabique/">Lecture syllabique</a>
+</div>
+
+</div>
+
+Les démos de LecturaLingua, de LecturaVoice et de LecturaTools utilisent la génération actuelle des modules de Lectura (v1). La licence commerciale et les modèles sont sur demande (voir l'[offre Pro]({{ '/offres/pro/' | relative_url }})).
 
 ---
 
@@ -70,7 +82,6 @@ Le site des produits de Lectura pour apprendre à lire : une méthode de lecture
 D'autres sites sont à l'étude :
 
 <ul class="projets-etude" markdown="0">
-  <li><span class="cp-icone">{% include icone-projet.html nom='outils' %}</span><img class="logo-etude" src="{{ '/assets/images/projets/lecturatools.webp' | relative_url }}" width="384" height="128" alt="LecturaTools"><span>Des outils de lecture</span></li>
   <li><span class="cp-icone">{% include icone-projet.html nom='de' %}</span><img class="logo-etude" src="{{ '/assets/images/projets/lecturagames.webp' | relative_url }}" width="384" height="128" alt="LecturaGames"><span>Des jeux de lettres et de sons</span></li>
   <li><span class="cp-icone">{% include icone-projet.html nom='livres' %}</span><img class="logo-etude" src="{{ '/assets/images/projets/lecturabooks.webp' | relative_url }}" width="384" height="128" alt="LecturaBooks"><span>Des livres</span></li>
 </ul>

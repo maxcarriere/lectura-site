@@ -9,7 +9,7 @@ description: "Lectura pour tous : apprendre à lire, des utilitaires pour lire e
 
 {% comment %} Maxime, 15/11/2026 : page Perso (ex-Particuliers), une entrée par site projet grand public (Education, Tools, Games, Books). Ces sites ne sont pas encore ouverts : un statut sobre par site, sans pastille par produit. Ancienne version : brain anciennes-pages/offres-particuliers_2026-11-15.md. {% endcomment %}
 
-Apprendre à lire, lire et écouter des textes, jouer avec les sons et les mots : les produits de Lectura pour tous sont présentés ici par projet. Chacun aura son site, qui ouvrira avec ses premiers produits. Dès aujourd'hui, plusieurs outils sont gratuits : la [lecture syllabique](https://lingua.lectura.world/syllabes) d'un texte sur LecturaLingua, la [lecture à voix haute avec surlignage](https://voice.lectura.world/tts) sur LecturaVoice et le dictionnaire [WiKiLeXiK](https://lexique.lectura.world/wikilexik).
+Apprendre à lire, lire et écouter des textes, jouer avec les sons et les mots : les produits de Lectura pour tous sont présentés ici par projet. Chacun aura son site, qui ouvrira avec ses premiers produits. Dès aujourd'hui, plusieurs outils sont gratuits : la [lecture syllabique](https://tools.lectura.world/lecture-syllabique/) d'un texte sur LecturaTools, la [lecture à voix haute avec surlignage](https://voice.lectura.world/tts) sur LecturaVoice et le dictionnaire [WiKiLeXiK](https://lexique.lectura.world/wikilexik).
 
 ---
 
@@ -24,7 +24,9 @@ Apprendre à lire, lire et écouter des textes, jouer avec les sons et les mots 
 
 ## LecturaTools {#tools}
 
-*Utilitaires* <span class="status-badge status-avenir">À l'étude</span>
+*Utilitaires*
+
+Le site [tools.lectura.world](https://tools.lectura.world) est ouvert : la [lecture syllabique](https://tools.lectura.world/lecture-syllabique/) d'un texte y est gratuite. Les utilitaires suivants sont à l'étude :
 
 - **Lecteur syllabique** · une application mobile qui photographie n'importe quel texte et en propose une lecture syllabique, avec un surlignage synchronisé : livres, emballages, mots écrits à la main… tout ce que l'enfant a sous les yeux devient un support d'apprentissage.
 - **Text Analyser** · un programme de bureau qui enrichit le texte affiché à l'écran, ou saisi par l'utilisateur, d'informations grammaticales et sémantiques, tirées des modèles d'analyse du langage de Lectura et du dictionnaire [WiKiLeXiK](https://lexique.lectura.world), et qui en propose une correction pédagogique.
