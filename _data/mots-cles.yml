@@ -43,6 +43,16 @@
   url: https://tools.lectura.world/lecture-syllabique/#editeurs
   projet: tools
   region: lecture
+- sigle: "Méthode de lecture"
+  libelle: "fiches interactives gratuites"
+  url: https://education.lectura.world/methode/fiches/
+  projet: education
+  region: lecture
+- sigle: "Cahier d'écriture"
+  libelle: "la route des lettres"
+  url: https://education.lectura.world/ecriture/fiches/
+  projet: education
+  region: ecriture
 - sigle: "STT"
   libelle: "reconnaissance vocale"
   url: https://voice.lectura.world/stt

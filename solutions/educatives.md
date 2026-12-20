@@ -33,7 +33,7 @@ L'analyse du langage permet de découper un texte en suivant la **prononciation 
 
 **Produits / Services**
 
-- Méthode de lecture (manuel, web).
+- Méthode de lecture (manuel, web). *Fiches interactives en ligne sur [LecturaEducation](https://education.lectura.world/methode/fiches/).*
 - Application mobile pour apprendre à lire.
 - Mini-jeux pour enfants, pour apprendre les syllabes.
 - Supports d'orthophonie.

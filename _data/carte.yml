@@ -34,7 +34,16 @@
   regions:
     - {id: synthese, nom: "Synthèse vocale"}
     - {id: reconnaissance, nom: "Reconnaissance vocale"}
-- {projet: education, nom: LecturaEducation, statut: "en préparation", continent: Afrique, x: 52, y: 46, icone: ardoise}
+- projet: education
+  continent: Afrique
+  x: 52
+  y: 46
+  nom: LecturaEducation
+  url: https://education.lectura.world/
+  icone: ardoise
+  regions:
+    - {id: lecture, nom: "Apprendre à lire"}
+    - {id: ecriture, nom: "Apprendre à écrire"}
 - {projet: games, nom: LecturaGames, statut: "à l'étude", continent: Amérique du Nord, x: 27, y: 25, icone: de}
 - {projet: books, nom: LecturaBooks, statut: "à l'étude", continent: Amérique du Sud, x: 36.5, y: 55, icone: livres}
 - projet: tools

@@ -30,6 +30,8 @@ Lectura est développé par Maxime Carrière, entrepreneur individuel, grâce à
     <a href="https://lexique.lectura.world" title="LecturaLexique : le lexique du français"><span class="cp-icone">{% include icone-projet.html nom='dictionary' %}</span><span>Lexique</span></a>
     <a href="https://lingua.lectura.world" title="LecturaLingua : l'écrit"><span class="cp-icone">{% include icone-projet.html nom='letters' %}</span><span>Lingua</span></a>
     <a href="https://voice.lectura.world" title="LecturaVoice : la voix"><span class="cp-icone">{% include icone-projet.html nom='headphones' %}</span><span>Voice</span></a>
+    <a href="https://tools.lectura.world" title="LecturaTools : des outils pour lire et écrire"><span class="cp-icone">{% include icone-projet.html nom='outils' %}</span><span>Tools</span></a>
+    <a href="https://education.lectura.world" title="LecturaEducation : apprendre à lire et à écrire"><span class="cp-icone">{% include icone-projet.html nom='ardoise' %}</span><span>Education</span></a>
   </div>
   <p class="ap-projets-suite">Les projets sont régulièrement améliorés et mis à jour. Les outils sont testables gratuitement et sans inscription. D’autres projets sont encore en phase de recherche ou en cours de développement.</p>
   <p class="ap-savoir"><a href="{{ '/decouvrir/projets/' | relative_url }}">En savoir plus sur les projets</a></p>

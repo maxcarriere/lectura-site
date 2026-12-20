@@ -33,7 +33,7 @@ Ce que couvre chaque licence : page [Licences]({{ '/offres/licences/' | relative
 
 ## Produits {#produits}
 
-Les produits ont leur prix affiché sur leur site projet, où ils s'achètent directement : les corpus (syllabes, mots illustrés) sur [LecturaLexique](https://lexique.lectura.world). Les produits pour apprendre à lire auront le leur sur LecturaEducation.
+Les produits ont leur prix affiché sur leur site projet, où ils s'achètent directement : les corpus (syllabes, mots illustrés) sur [LecturaLexique](https://lexique.lectura.world). Les produits pour apprendre à lire auront le leur sur [LecturaEducation](https://education.lectura.world).
 
 ---
 

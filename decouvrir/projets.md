@@ -2,7 +2,7 @@
 title: Les projets
 layout: default
 permalink: /decouvrir/projets/
-description: "Les sites projets de Lectura : LecturaLexique, LecturaLingua et LecturaVoice en ligne, avec leurs démos, et LecturaEducation en préparation."
+description: "Les sites projets de Lectura en ligne : LecturaLexique, LecturaLingua, LecturaVoice, LecturaTools et LecturaEducation, avec leurs démos et leurs fiches gratuites."
 ---
 
 Chaque projet de Lectura a son propre site. On y trouve la présentation détaillée, les démos et, quand il y en a, les offres. Cette page les présente en bref.
@@ -63,19 +63,25 @@ Des outils gratuits pour lire et écrire le français, sans inscription : la lec
 
 </div>
 
+<div class="projet-bloc" markdown="1">
+
+<h3 class="projet-titre" id="lecturaeducation"><span class="cp-icone">{% include icone-projet.html nom='ardoise' %}</span><a class="projet-logo" href="https://education.lectura.world"><img src="{{ '/assets/images/projets/lecturaeducation.webp' | relative_url }}" width="384" height="128" alt="LecturaEducation"></a></h3>
+
+Le projet de Lectura consacré à l'apprentissage. La **méthode de lecture**, syllabique et progressive, propose plus d'une centaine de fiches interactives gratuites, avec la voix et la reconnaissance vocale de Lectura ; le livre papier et l'application mobile sont en préparation. Le **cahier d'écriture** commence par une fiche gratuite, la route des lettres, pour apprendre à tracer les lettres avec le doigt. L'**imagier de la lecture**, en français et en anglais, est en préparation.
+
+<div class="cta-links">
+  <a href="https://education.lectura.world">education.lectura.world</a>
+  <a href="https://education.lectura.world/methode/fiches/">Fiches de lecture</a>
+  <a href="https://education.lectura.world/ecriture/fiches/">La route des lettres</a>
+</div>
+
+</div>
+
 Les démos de LecturaLingua, de LecturaVoice et de LecturaTools utilisent la génération actuelle des modules de Lectura (v1). La licence commerciale et les modèles sont sur demande (voir l'[offre Pro]({{ '/offres/pro/' | relative_url }})).
 
 ---
 
-## En préparation
-
-<div class="projet-bloc" markdown="1">
-
-<h3 class="projet-titre" id="lecturaeducation"><span class="cp-icone">{% include icone-projet.html nom='ardoise' %}</span><span class="projet-logo"><img src="{{ '/assets/images/projets/lecturaeducation.webp' | relative_url }}" width="384" height="128" alt="LecturaEducation"></span></h3>
-
-Le site des produits de Lectura pour apprendre à lire : une méthode de lecture (manuel et application), des applications et des jeux, des histoires syllabiques. **En préparation** : Lectura construit d'abord les ressources communes à ces produits, une liste de mots illustrés et la progression des leçons. Le site ouvrira avec le premier produit.
-
-</div>
+## À l'étude
 
 <div class="projet-bloc" markdown="1">
 

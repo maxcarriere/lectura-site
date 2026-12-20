@@ -9,16 +9,19 @@ description: "Lectura pour tous : apprendre à lire, des utilitaires pour lire e
 
 {% comment %} Maxime, 15/11/2026 : page Perso (ex-Particuliers), une entrée par site projet grand public (Education, Tools, Games, Books). Ces sites ne sont pas encore ouverts : un statut sobre par site, sans pastille par produit. Ancienne version : brain anciennes-pages/offres-particuliers_2026-11-15.md. {% endcomment %}
 
-Apprendre à lire, lire et écouter des textes, jouer avec les sons et les mots : les produits de Lectura pour tous sont présentés ici par projet. Chacun aura son site, qui ouvrira avec ses premiers produits. Dès aujourd'hui, plusieurs outils sont gratuits : la [lecture syllabique](https://tools.lectura.world/lecture-syllabique/) d'un texte sur LecturaTools, la [lecture à voix haute avec surlignage](https://voice.lectura.world/tts) sur LecturaVoice et le dictionnaire [WiKiLeXiK](https://lexique.lectura.world/wikilexik).
+Apprendre à lire, lire et écouter des textes, jouer avec les sons et les mots : les produits de Lectura pour tous sont présentés ici par projet. Chacun aura son site, qui ouvrira avec ses premiers produits. Dès aujourd'hui, plusieurs outils sont gratuits : les [fiches interactives de la méthode de lecture](https://education.lectura.world/methode/fiches/) sur LecturaEducation, la [lecture syllabique](https://tools.lectura.world/lecture-syllabique/) d'un texte sur LecturaTools, la [lecture à voix haute avec surlignage](https://voice.lectura.world/tts) sur LecturaVoice et le dictionnaire [WiKiLeXiK](https://lexique.lectura.world/wikilexik).
 
 ---
 
 ## LecturaEducation {#education}
 
-*Éducatif* <span class="status-badge status-cours">En préparation</span>
+*Éducatif*
 
-- **Méthode de lecture** · un manuel syllabique progressif, des sons isolés jusqu'aux graphies complexes.
-- **Applications mobiles** · pour apprendre à lire et à compter, autour de la méthode.
+Le site [education.lectura.world](https://education.lectura.world) est ouvert : les fiches interactives de la méthode de lecture et du cahier d'écriture y sont gratuites.
+
+- **Méthode de lecture** · une méthode syllabique progressive, des sons isolés jusqu'aux graphies complexes : plus d'une centaine de [fiches interactives gratuites](https://education.lectura.world/methode/fiches/) ; le livre papier et l'application mobile sont en préparation.
+- **Cahier d'écriture** · apprendre à tracer les lettres, puis à écrire ses premiers mots : la [route des lettres](https://education.lectura.world/ecriture/fiches/), gratuite.
+- **Imagier de la lecture** · les mots du quotidien de l'enfant, en français et en anglais, en livre et en vidéos : en préparation.
 
 ---
 
